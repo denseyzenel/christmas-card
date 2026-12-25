@@ -1,4 +1,17 @@
+"""
+A Christmas postcard, written in Python.
 
+Run it:             pip install pygame-ce
+                    python christmas_card.py
+
+Click the postcard (or press Space). Click it again to replay.
+F11 toggles full screen, Esc quits.
+
+Make a double-click app that needs no Python (run on the same kind of computer
+as the receiver's: Windows makes an .exe, a Mac makes a Mac app):
+                    pip install pyinstaller
+                    pyinstaller --onefile --windowed christmas_card.py
+"""
 import base64
 import io
 import math
